@@ -1,0 +1,320 @@
+{
+  "title": "AURA SYSTEM: LEVEL 0 — Episode 1: Raat 12:00 Ka Secret",
+  "series": "AURA SYSTEM",
+  "episode": 1,
+  "language": "Hindi / Hinglish",
+  "aspect_ratio": "16:9",
+  "resolution": [1280, 720],
+  "fps": 24,
+  "chapters": [
+    {"id": 1, "title": "CHAPTER 1", "subtitle": "RAAT 12:00 KA GLITCH", "start_scene": "s01"},
+    {"id": 2, "title": "CHAPTER 2", "subtitle": "HOTEL OBEROI AUR SAFED KUTTA", "start_scene": "s05"},
+    {"id": 3, "title": "CHAPTER 3", "subtitle": "PAHAADON KA GAON", "start_scene": "s09"},
+    {"id": 4, "title": "CHAPTER 4", "subtitle": "POLICE STATION MEIN BHOOKAMP", "start_scene": "s13"},
+    {"id": 5, "title": "CHAPTER 5", "subtitle": "PAHADI PATIO KI SHAAM", "start_scene": "s17"},
+    {"id": 6, "title": "CHAPTER 6", "subtitle": "LEVEL 1 UNLOCK", "start_scene": "s20"}
+  ],
+  "voices": {
+    "narrator": {"voice": "hm_omega", "lang": "hi", "speed": 0.98, "fx": "clean"},
+    "kabir":    {"voice": "hm_omega", "lang": "hi", "speed": 0.95, "fx": "kabir"},
+    "system":   {"voice": "hm_psi",   "lang": "hi", "speed": 1.02, "fx": "system"},
+    "meera":    {"voice": "hf_alpha", "lang": "hi", "speed": 1.00, "fx": "clean"},
+    "vikram":   {"voice": "hm_psi",   "lang": "hi", "speed": 0.88, "fx": "deep"},
+    "riya":     {"voice": "hf_beta",  "lang": "hi", "speed": 1.02, "fx": "clean"}
+  },
+  "scenes": [
+    {
+      "id": "s01",
+      "chapter": 1,
+      "image": "assets/scenes/s01.png",
+      "camera": "zoom_in_fast",
+      "bgm": "mystery",
+      "hud": {"badge": "00:00:00 AM", "sub": "ANOMALY DETECTED", "color": "cyan"},
+      "lines": [
+        {"speaker": "narrator", "tts": "अगर रात के ठीक बारह बजे, आपकी घड़ी रुक जाए और एक नीली स्क्रीन आपकी कोई एक याद मांग ले... तो क्या आप उसे खोलने की हिम्मत करेंगे?", "caption": "Agar raat ke theek 12:00 baje, aapki ghadi ruk jaaye aur ek neeli screen aapki ek yaad maang le... toh kya aap use kholenge?", "sfx": "boom", "pause_after": 0.7},
+        {"speaker": "narrator", "tts": "यही सवाल एक ऐसे इक्कीस साल के लड़के के सामने आया, जिसके पास किराया देने तक के पैसे नहीं थे।", "caption": "Yahi sawaal ek 21 saal ke ladke ke saamne aaya, jiske paas kiraya dene tak ke paise nahi the.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "उसका नाम था कबीर शर्मा। दिन में डिलीवरी बॉय, और रात में बस एक थका हुआ किराएदार।", "caption": "Uska naam tha Kabir Sharma. Din mein delivery boy, aur raat mein bas ek thaka hua kiraayedar.", "pause_after": 0.6},
+        {"speaker": "system", "tts": "सिस्टम सिंक्रोनाइज़ेशन पूरा हुआ। होस्ट आईडी: कबीर शर्मा। स्टेटस: लेवल शून्य।", "caption": "[SYSTEM] Synchronization complete. Host ID: Kabir Sharma. Status: LEVEL 0.", "sfx": "ding", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s02",
+      "chapter": 1,
+      "image": "assets/scenes/s02.png",
+      "camera": "pan_right",
+      "bgm": "mystery",
+      "hud": {"badge": "AURA SYSTEM", "sub": "SPEED | AURA | MIND | SHIELD", "color": "cyan"},
+      "lines": [
+        {"speaker": "narrator", "tts": "कबीर के छोटे से अंधेरे कमरे में बस एक पुराना टेबल लैंप जल रहा था, और खिड़की के बाहर चांद और शहर की ठंडी रोशनी थी।", "caption": "Kabir ke chhote se andhere kamre mein bas ek purana table lamp jal raha tha, aur khidki ke bahar chandni thi.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "लेकिन उस रात, हवा में एक विशाल नीली कांच जैसी स्क्रीन अपने आप तैरने लगी।", "caption": "Lekin us raat, hawa mein ek vishaal neeli kaanch jaisi screen apne aap tairne lagi.", "sfx": "whoosh", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "स्क्रीन पर चार चमकते आइकन थे: रफ्तार, आभा, दिमाग, और सुरक्षा।", "caption": "Screen par chaar chamakte icons the: SPEED, AURA, MIND, aur SHIELD.", "pause_after": 0.5},
+        {"speaker": "kabir", "tts": "यह कोई सपना है क्या? या फिर आज दिन भर की थकान से मेरा दिमाग खराब हो गया है?", "caption": "Kabir: \"Yeh koi sapna hai kya? Ya thakaan se mera dimaag kharab ho gaya hai?\"", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "उसने कांपते हाथों से नीले पैनल को छुआ, और हवा में ठंडी बिजली जैसी एक लहर दौड़ गई।", "caption": "Usne kaanpte haathon se neele panel ko chhua, aur hawa mein thandi bijli jaisi lehar daud gayi.", "sfx": "glitch", "pause_after": 0.7}
+      ]
+    },
+    {
+      "id": "s03",
+      "chapter": 1,
+      "image": "assets/scenes/s03.png",
+      "camera": "zoom_in",
+      "bgm": "mystery",
+      "hud": {"badge": "STARTER GIFT", "sub": "OPENING REWARD BOX...", "color": "cyan"},
+      "lines": [
+        {"speaker": "system", "tts": "बधाई हो। नया उपयोगकर्ता चुना गया। स्टार्टर गिफ्ट बॉक्स तैयार है। क्या आप इसे खोलना चाहते हैं?", "caption": "[SYSTEM] Badhaai ho. Naya Host chuna gaya. Starter Gift Box taiyaar hai.", "sfx": "ding", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "कबीर बिस्तर के किनारे बैठ गया। उसकी सांसें तेज़ थीं। उसके सामने चमकता हुआ एक नीला गिफ्ट बॉक्स घूम रहा था।", "caption": "Kabir bistar ke kinaare baith gaya. Uske saamne ek chamakta neela Gift Box ghoom raha tha.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "उसने सोचा शायद इसमें पैसे होंगे, या सुपर पावर जैसी कोई चीज़, जिससे उसकी ज़िंदगी रातों रात बदल जाएगी।", "caption": "Usne socha shayad ismein paise honge, ya koi superpower jisse uski zindagi badal jaayegi.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "जैसे ही उसने अपनी उंगली आगे बढ़ाई, वह नीला डिब्बा हल्की सी चिंगारी के साथ हवा में खुल गया।", "caption": "Jaise hi usne ungli badhaayi, woh neela dibba halki chingaari ke saath khul gaya.", "sfx": "whoosh", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "अंदर से कोई सोना या हथियार नहीं निकला... बल्कि एक छोटी सी नीली रोशनी निकली और सीधे उसकी टूटी हुई चांदी की घड़ी में समा गई।", "caption": "Andar se koi sona nahi nikla... ek chhoti si neeli roshni uski tooti chandi ki ghadi mein sama gayi.", "sfx": "boom", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s04",
+      "chapter": 1,
+      "image": "assets/scenes/s04.png",
+      "camera": "zoom_out",
+      "bgm": "mystery",
+      "hud": {"badge": "STATS: 0 / 0 / 0 / 0", "sub": "HIDDEN SKILL: SILENT EYE", "color": "gold"},
+      "lines": [
+        {"speaker": "narrator", "tts": "कबीर ने अपनी ठुड्डी पर हाथ रखा और चौंककर अपने चारों आंकड़े देखने लगा।", "caption": "Kabir ne apni thuddi par haath rakha aur chaunkkar apne chaaron stats dekhne laga.", "pause_after": 0.5},
+        {"speaker": "system", "tts": "रफ्तार: शून्य। ताकत: शून्य। दिमाग: शून्य। सुरक्षा: शून्य। विशेष क्षमता अनलॉक: साइलेंट ऑब्ज़रवेशन लेवल एक।", "caption": "[SYSTEM] Speed: 0. Aura: 0. Mind: 0. Shield: 0. Hidden Skill: SILENT OBSERVATION LV.1", "sfx": "ding", "pause_after": 0.7},
+        {"speaker": "kabir", "tts": "मतलब मुझे सुपर पावर नहीं, बस चीज़ों को गौर से देखने की ताकत मिली है? वाह... मज़ाक अच्छा था।", "caption": "Kabir: \"Matlab superpower nahi, bas cheezon ko gaur se dekhne ki taakat? Waah... mazaak accha tha.\"", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "लेकिन तभी उसकी नज़र कमरे की दीवार के एक कोने पर गई, और उसे पहली बार एक लाल चेतावनी चमकती हुई दिखी।", "caption": "Tabhi uski nazar deewar par gayi, jahan pehli baar ek laal chetaavni chamak rahi thi.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "सिस्टम उसे ताकत नहीं, बल्कि वह सच दिखाने वाला था जिसे पूरी दुनिया जानबूझकर छुपा रही थी।", "caption": "System use taakat nahi, balki woh sach dikhaane waala tha jise duniya chhupa rahi thi.", "sfx": "riser", "pause_after": 0.9}
+      ]
+    },
+    {
+      "id": "s05",
+      "chapter": 2,
+      "image": "assets/scenes/s05.png",
+      "camera": "pan_left",
+      "bgm": "tension",
+      "hud": {"badge": "HOTEL OBEROI", "sub": "MORNING 10:15 AM", "color": "cyan"},
+      "lines": [
+        {"speaker": "narrator", "tts": "अगली सुबह दस बजकर पंद्रह मिनट पर, शहर के सबसे बड़े लक्ज़री होटल के बाहर भीड़ और कैमरों का तूफान मचा था।", "caption": "Agli subah 10:15 AM, shahar ke sabse bade luxury hotel ke bahar bheed aur cameras ka toofan tha.", "sfx": "camera", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "काला टॉप और लाल पैंट पहने, मीरा ओबेरॉय तेज़ कदमों से बाहर निकली। उसकी गोद में उसका छोटा सफेद कुत्ता स्नोई था।", "caption": "Kaala top aur laal pant pehne Meera Oberoi bahar nikli. God mein uska safed kutta Snowy tha.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "दो लंबे बॉडीगार्ड उसके आगे-पीछे चल रहे थे, और दर्जनों रिपोर्टर लगातार कैमरे चमका रहे थे।", "caption": "Do bodyguards aage-peeche chal rahe the, aur darjanon reporters lagataar cameras chamka rahe the.", "sfx": "camera", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "मीरा सिर्फ एक मशहूर एक्ट्रेस नहीं, बल्कि पचास करोड़ के ओबेरॉय चैरिटी ट्रस्ट की इकलौती वारिस थी।", "caption": "Meera sirf ek actress nahi, balki 50 crore ke Oberoi Charity Trust ki iklauti waaris thi.", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "लेकिन उसके चेहरे की चमक के पीछे एक गहरी थकान छिपी थी... जिसे भीड़ का एक भी कैमरा नहीं पकड़ पा रहा था।", "caption": "Lekin uski muskaan ke peeche ek gehri thakaan thi... jise koi camera nahi pakad pa raha tha.", "pause_after": 0.7}
+      ]
+    },
+    {
+      "id": "s06",
+      "chapter": 2,
+      "image": "assets/scenes/s06.png",
+      "camera": "zoom_in",
+      "bgm": "tension",
+      "hud": {"badge": "ALERT: TRACKER", "sub": "SCANNING TARGET...", "color": "red"},
+      "lines": [
+        {"speaker": "narrator", "tts": "सड़क के उस पार, कबीर अपने पुराने स्कूटर पर एक पार्सल देने के लिए रुका हुआ था।", "caption": "Sadak ke us paar, Kabir apne purane scooter par ek parcel dene ke liye ruka tha.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "अचानक उसकी कलाई की चांदी की घड़ी तेज़ी से कांपने लगी, और उसकी आंखों के सामने नीला रडार खुल गया।", "caption": "Achanak uski chandi ki ghadi kaanpne lagi, aur aankhon ke saamne neela radar khul gaya.", "sfx": "ding", "pause_after": 0.6},
+        {"speaker": "system", "tts": "खतरा पहचाना गया। दूरी: अठारह मीटर। सफेद कुत्ते के पट्टे के नीचे एक गुप्त माइक्रो ट्रैकर और ऑडियो चिप लगी है।", "caption": "[SYSTEM] Khatra mila. Doori: 18m. Snowy ke collar ke neeche hidden micro-tracker chip hai.", "sfx": "glitch", "pause_after": 0.7},
+        {"speaker": "kabir", "tts": "एक सेकंड... उस कुत्ते के गले में? ये किसने लगाया, और क्यों?", "caption": "Kabir: \"Ek second... us kutte ke gale mein? Yeh kisne lagaya, aur kyun?\"", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "तभी भीड़ में खड़े एक सूट वाले आदमी ने चुपचाप अपने जेब से फोन निकाला, और स्नोई अचानक डरकर चीख पड़ा।", "caption": "Tabhi bheed mein ek aadmi ne jeb se phone nikala, aur Snowy achanak darkar cheekh pada.", "pause_after": 0.7}
+      ]
+    },
+    {
+      "id": "s07",
+      "chapter": 2,
+      "image": "assets/scenes/s07.png",
+      "camera": "shake",
+      "bgm": "tension",
+      "hud": {"badge": "PREDICTION: 2.4s", "sub": "EMERGENCY INTERCEPT", "color": "red"},
+      "lines": [
+        {"speaker": "narrator", "tts": "फ्लैश की चमक से घबराकर स्नोई मीरा की गोद से फिसल गया और सीधा चलती हुई सड़क की तरफ भाग पड़ा!", "caption": "Flash se ghabrakar Snowy Meera ki god se phisal gaya aur seedha chalti sadak ki taraf bhaag pada!", "sfx": "boom", "pause_after": 0.5},
+        {"speaker": "meera", "tts": "स्नोई! नहीं! रुको, कोई उसे पकड़ो!", "caption": "Meera: \"Snowy! Nahi! Ruko, koi use pakdo!\"", "pause_after": 0.4},
+        {"speaker": "narrator", "tts": "सामने से एक तेज़ रफ्तार काली एसयूवी आ रही थी। ड्राइवर का ध्यान भी सड़क पर नहीं था।", "caption": "Saamne se ek tez raftaar kaali SUV aa rahi thi. Waqt sirf do second tha.", "sfx": "whoosh", "pause_after": 0.5},
+        {"speaker": "system", "tts": "सिमुलेशन चालू। दो दशमलव चार सेकंड में टक्कर। बाईं ओर से सुरक्षित रास्ता उपलब्ध है।", "caption": "[SYSTEM] 2.4 seconds mein takkar. Baayein taraf se safe route available hai.", "sfx": "ding", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "कबीर ने बिना सोचे-समझे नीली लाइन को फॉलो किया, स्कूटर छोड़कर छलांग लगाई, और हवा में ही स्नोई को सीने से लगा लिया!", "caption": "Kabir ne neeli line follow ki, chhalaang lagaayi, aur hawa mein hi Snowy ko bacha liya!", "sfx": "boom", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s08",
+      "chapter": 2,
+      "image": "assets/scenes/s08.png",
+      "camera": "zoom_in",
+      "bgm": "tension",
+      "hud": {"badge": "VIRAL MOMENT", "sub": "FIRST CONTACT", "color": "cyan"},
+      "lines": [
+        {"speaker": "narrator", "tts": "सड़क पर अचानक सन्नाटा छा गया। गाड़ी के टायर चीखकर रुके, और हर कैमरा अब कबीर की तरफ मुड़ गया।", "caption": "Sadak par sannaata chha gaya. Har camera ab sirf Kabir ki taraf mud gaya.", "sfx": "camera", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "मीरा दौड़कर वहां पहुंची और अपने कुत्ते को वापस लिया। उसकी सांसें फूल रही थीं, पर उसकी आंखें शक्की थीं।", "caption": "Meera daudkar pahunchi aur Snowy ko wapas liya. Uski aankhein ab bhi shak se bhari thi.", "pause_after": 0.5},
+        {"speaker": "meera", "tts": "तुम कौन हो? पहले से यहां खड़े होकर कैमरे का इंतज़ार कर रहे थे क्या? वायरल होने का सस्ता तरीका ढूंढ लिया?", "caption": "Meera: \"Tum kaun ho? Viral hone ka sasta tareeka dhoondh liya kya?\"", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "भीड़ हंसने लगी। कबीर ने कोई सफाई नहीं दी। उसने बस अपने कपड़े झाड़े और मीरा के पास जाकर धीरे से फुसफुसाया।", "caption": "Kabir ne koi safaai nahi di. Usne bas Meera ke paas jaakar dheere se kaha—", "pause_after": 0.5},
+        {"speaker": "kabir", "tts": "मैडम, वीडियो से डरना बंद करो। तुम्हारे कुत्ते के पट्टे में एक लाइव ऑडियो चिप है... और वह तुम्हारी ही कार से जुड़ी है।", "caption": "Kabir: \"Tumhare kutte ke collar mein ek live audio chip hai... aur woh tumhari hi car se judi hai.\"", "sfx": "boom", "pause_after": 0.8},
+        {"speaker": "narrator", "tts": "एक सेकंड में मीरा के चेहरे का रंग उड़ गया। उसके पास अब सिर्फ एक रास्ता था—कबीर को सच जानने के लिए साथ ले जाना।", "caption": "Ek second mein Meera ke chehre ka rang ud gaya. Ab uske paas koi chaara nahi tha.", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s09",
+      "chapter": 3,
+      "image": "assets/scenes/s09.png",
+      "camera": "pan_right",
+      "bgm": "calm",
+      "hud": {"badge": "MOUNTAIN RETREAT", "sub": "HIDDEN QUEST ACTIVE", "color": "cyan"},
+      "lines": [
+        {"speaker": "narrator", "tts": "शहर की शोरगुल भरी ज़िंदगी से दूर, पहाड़ों के बीच एक शांत सा गांव था—जहां लकड़ी के पुराने बाड़ और ठंडी हवा चलती थी।", "caption": "Shahar se door, pahaadon ke beech ek shaant gaon tha—lakdi ke baad aur thandi hawa.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "मीरा यहां मीडिया से छुपकर आई थी, क्योंकि किसी ने रातों रात उसके खिलाफ झूठी खबरें फैलाने की साजिश रची थी।", "caption": "Meera yahan media se chhupkar aayi thi, kyunki kisi ne uske khilaaf badi saazish rachi thi.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "खुले आंगन में दोनों आमने-सामने खड़े थे। मीरा के हाथ बंधे थे, और उसकी निगाहें अब भी सवाल कर रही थीं।", "caption": "Khule aangan mein dono aamne-saamne khade the. Meera ki aankhein ab bhi sawaal kar rahi thi.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "लेकिन दोनों के ठीक बीच, सिर्फ कबीर की आंखों में एक नीला चमकता हुआ सुरक्षा घेरा चुपचाप घूम रहा था।", "caption": "Lekin dono ke beech, sirf Kabir ko ek chamakta neela aura ghera dikhai de raha tha.", "sfx": "ding", "pause_after": 0.6},
+        {"speaker": "meera", "tts": "चलो, अब बताओ। तुम्हें उस चिप के बारे में कैसे पता चला? क्या तुम भी किसी विरोधी के लिए काम करते हो?", "caption": "Meera: \"Ab batao, tumhein us chip ke baare mein kaise pata chala?\"", "pause_after": 0.7}
+      ]
+    },
+    {
+      "id": "s10",
+      "chapter": 3,
+      "image": "assets/scenes/s10.png",
+      "camera": "zoom_in",
+      "bgm": "calm",
+      "hud": {"badge": "EVIDENCE FOUND", "sub": "ENCRYPTED MICRO-CHIP", "color": "gold"},
+      "lines": [
+        {"speaker": "narrator", "tts": "कबीर ने बिना गुस्सा हुए लकड़ी के बरामदे से स्नोई को बुलाया, और उसके गले का लाल पट्टा धीरे से खोला।", "caption": "Kabir ne shaanti se Snowy ko bulaya, aur uske gale ka patta dheere se khola.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "उसकी दो उंगलियों के बीच एक काला, बेहद छोटा चमकता हुआ टुकड़ा था—इतना छोटा कि आम इंसान कभी देख ही न पाता।", "caption": "Uski ungliyon ke beech ek behad chhota kaala micro-chip tha—jo aam aankh nahi dekh sakti.", "sfx": "whoosh", "pause_after": 0.6},
+        {"speaker": "kabir", "tts": "यह कोई साधारण ट्रैकर नहीं है। इसमें हर तीन घंटे में ऑटोमेटिक रिकॉर्डिंग अपलोड होती है।", "caption": "Kabir: \"Yeh sadhaaran tracker nahi hai. Ismein har 3 ghante mein audio upload hoti hai.\"", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "मीरा ने जैसे ही उस चिप पर छपा छोटा सा सिल्वर लोगो देखा, उसके पैरों तले ज़मीन खिसक गई।", "caption": "Meera ne jaise hi us chip par chhapa silver logo dekha, uske hosh ud gaye.", "sfx": "boom", "pause_after": 0.6},
+        {"speaker": "meera", "tts": "यह लोगो... यह तो हमारे खुद के चैरिटी ट्रस्ट की प्राइवेट सिक्योरिटी कंपनी का है। मतलब धोखा अंदर से हुआ है!", "caption": "Meera: \"Yeh logo toh hamari hi security company ka hai! Matlab dhokha andar se hua hai!\"", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s11",
+      "chapter": 3,
+      "image": "assets/scenes/s11.png",
+      "camera": "zoom_out",
+      "bgm": "calm",
+      "hud": {"badge": "QUEST #2 UNLOCKED", "sub": "PROTECT THE TRUTH", "color": "cyan"},
+      "lines": [
+        {"speaker": "narrator", "tts": "शाम ढलने लगी थी। पहाड़ों पर सुनहरी धूप फैल गई। मीरा लकड़ी के बाड़ के पास बैठकर चुपचाप घाटी को देख रही थी।", "caption": "Shaam dhalne lagi thi. Meera baad ke paas baithkar chupchaap ghaati ko dekh rahi thi.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "पहली बार उसका घमंडी चेहरा पिघल चुका था। उसने बताया कि कल सुबह पचास करोड़ के ट्रस्ट की मीटिंग है।", "caption": "Usne bataya ki kal subah 50 crore ke trust ki meeting hai, aur use phansaane ki taiyaari hai.", "pause_after": 0.5},
+        {"speaker": "meera", "tts": "अगर कल तक असली सबूत नहीं मिला, तो मेरी एक नकली रिकॉर्डिंग जारी हो जाएगी और मेरे पिता की पूरी मेहनत डूब जाएगी।", "caption": "Meera: \"Agar kal tak asli saboot nahi mila, toh mere pita ki saari mehnat doob jaayegi.\"", "pause_after": 0.6},
+        {"speaker": "system", "tts": "नया मिशन: सूर्योदय से पहले सच को बचाओ। इनाम: लेवल एक अनलॉक और गुप्त डेटा एक्सेस।", "caption": "[SYSTEM] Naya Mission: Suryoday se pehle sach bachao. Reward: LEVEL 1 UNLOCK.", "sfx": "ding", "pause_after": 0.7},
+        {"speaker": "kabir", "tts": "फिक्र मत करो। जो लोग अंधेरे में खेलते हैं... उन्हें आज रात पहली बार नीली रोशनी दिखेगी।", "caption": "Kabir: \"Fikr mat karo. Andhere mein khelne waalon ko aaj pehli baar neeli roshni dikhegi.\"", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s12",
+      "chapter": 3,
+      "image": "assets/scenes/s12.png",
+      "camera": "pan_left",
+      "bgm": "tension",
+      "hud": {"badge": "INTRUDER ALERT", "sub": "DRONE SIGNAL DETECTED", "color": "red"},
+      "lines": [
+        {"speaker": "narrator", "tts": "रात के ग्यारह बजे, पूरा गांव सो चुका था। लेकिन कबीर की घड़ी अचानक फिर से नीली चमकने लगी।", "caption": "Raat ke 11 baje, poora gaon so chuka tha. Tabhi Kabir ki ghadi phir neeli chamakne lagi.", "sfx": "heartbeat", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "पेड़ों के पीछे एक ग्रे हुडी पहने आदमी खड़ा था, जिसके हाथ में एक छोटा ब्लैक कैमरा ड्रोन चमक रहा था।", "caption": "Pedon ke peeche ek grey hoodie waala aadmi khada tha, haath mein camera drone ke saath.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "सिस्टम ने तुरंत पूरी गीली सड़क पर एक चमकदार नीला ग्रिड बिछा दिया—उस आदमी का हर कदम साफ दिख रहा था।", "caption": "System ne turant poori sadak par neela grid bichha diya—us aadmi ka har kadam saaf tha.", "sfx": "whoosh", "pause_after": 0.5},
+        {"speaker": "kabir", "tts": "रुक जा। यह ड्रोन किसके लिए उड़ रहा है?", "caption": "Kabir: \"Ruk ja. Yeh drone kiske liye ud raha hai?\"", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "वह आदमी घबराकर भागा और एक धुंधली मोड़ पर अपना मेमोरी कार्ड गिरा बैठा... लेकिन कहानी का असली भूचाल तो शहर के पुलिस स्टेशन में मचने वाला था।", "caption": "Woh aadmi bhaag gaya aur apna memory card gira baitha... par asli bhookamp police station mein tha.", "sfx": "riser", "pause_after": 0.9}
+      ]
+    },
+    {
+      "id": "s13",
+      "chapter": 4,
+      "image": "assets/scenes/s13.png",
+      "camera": "zoom_in",
+      "bgm": "police",
+      "hud": {"badge": "POLICE STATION", "sub": "03:12 AM — CASE FILE #409", "color": "cyan"},
+      "lines": [
+        {"speaker": "narrator", "tts": "रात के तीन बजकर बारह मिनट पर, शहर के पुलिस स्टेशन में एक ही टेबल की लाइट जल रही थी।", "caption": "Raat ke 3:12 AM, police station mein sirf ek table ki light jal rahi thi.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "इंस्पेक्टर विक्रम राठौर, जो पंद्रह साल से हर बड़े केस को चुटकियों में सुलझा चुके थे, आज अपना सिर दोनों हाथों से पकड़कर बैठे थे।", "caption": "Inspector Vikram Rathore, 15 saal ka anubhav, aaj apna sir pakadkar baithe the.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "उनके ठीक पीछे दीवार पर लिखा था—सत्यमेव जयते। लेकिन आज उनके सामने रखा सबूत हर सच को झुठला रहा था।", "caption": "Deewar par likha tha Satyamev Jayate. Par aaj unke saamne ka saboot sab kuch jhutla raha tha.", "pause_after": 0.6},
+        {"speaker": "vikram", "tts": "यह कैसे मुमकिन है? एक साधारण डिलीवरी बॉय को सेकंड के चौथे हिस्से में गाड़ी की रफ्तार का पता कैसे चल सकता है?", "caption": "Inspector: \"Yeh kaise mumkin hai? Ek delivery boy ko 2.4 second pehle takkar ka pata kaise chala?\"", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s14",
+      "chapter": 4,
+      "image": "assets/scenes/s14.png",
+      "camera": "zoom_in_fast",
+      "bgm": "police",
+      "hud": {"badge": "CCTV ARCHIVE", "sub": "FRAME 12:00:01 AM", "color": "red"},
+      "lines": [
+        {"speaker": "narrator", "tts": "उन्होंने कंप्यूटर स्क्रीन पर दोबारा पिछली रात की सीसीटीवी फुटेज प्ले की।", "caption": "Unhone computer screen par dobara pichhli raat ki CCTV footage play ki.", "sfx": "glitch", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "रात के ठीक बारह बजे सड़क पूरी तरह खाली थी। लेकिन बारह बजकर एक सेकंड पर, एक अजीब सी नीली धारी पूरी स्क्रीन पर फैल गई!", "caption": "12:00:00 AM sadak khaali thi. Par 12:00:01 AM par ek ajeeb neeli dhaari screen par phail gayi!", "sfx": "boom", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "उसी फ्रेम में कबीर के कमरे की खिड़की से नीली रोशनी बाहर फूट रही थी... और ठीक उसी पल शहर की तीन स्ट्रीट लाइटें बंद हो गईं।", "caption": "Usi frame mein Kabir ki khidki se neeli roshni nikli... aur 3 street lights band ho gayi.", "pause_after": 0.6},
+        {"speaker": "vikram", "tts": "कोई टेक्नोलॉजी, कोई हैकर, या फिर कोई ऐसी चीज़ जो हमारी फाइलों में दर्ज ही नहीं है?", "caption": "Inspector: \"Koi hacker, ya phir koi aisi cheez jo hamari files mein darj hi nahi hai?\"", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s15",
+      "chapter": 4,
+      "image": "assets/scenes/s15.png",
+      "camera": "pan_right",
+      "bgm": "police",
+      "hud": {"badge": "3 MATCHING DATES", "sub": "CITY ARCHIVES LINKED", "color": "gold"},
+      "lines": [
+        {"speaker": "narrator", "tts": "इंस्पेक्टर राठौर ने लाल धागे से दीवार पर तीन पुरानी फाइलें जोड़ दीं। हर केस में एक ही बात कॉमन थी।", "caption": "Inspector ne laal dhaage se teen purani files jod di. Har case mein ek hi cheez common thi.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "दो हफ्ते पहले एक पुल हादसा, पांच दिन पहले एक बैंक अलार्म, और आज होटल ओबेरॉय के बाहर की वारदात।", "caption": "Pul haadsa, bank alarm, aur aaj Hotel Oberoi—teeno jagah waqt se pehle glitch hua tha.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "तीनों तस्वीरों में कोने में एक ही धुंधली सी चांदी की घड़ी चमक रही थी... कबीर शर्मा की घड़ी।", "caption": "Teeno tasveeron mein ek hi chandi ki ghadi chamak rahi thi... Kabir Sharma ki ghadi.", "sfx": "heartbeat", "pause_after": 0.7},
+        {"speaker": "vikram", "tts": "तो ये लड़का सिर्फ संयोग से वहां नहीं था... कोई है जो पूरे शहर की चाल देख रहा है।", "caption": "Inspector: \"Yeh sirf sanyog nahi tha... koi poore shahar ki chaal dekh raha hai.\"", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s16",
+      "chapter": 4,
+      "image": "assets/scenes/s16.png",
+      "camera": "zoom_out",
+      "bgm": "police",
+      "hud": {"badge": "DAWN BREAK", "sub": "ANONYMOUS TIP RECEIVED", "color": "cyan"},
+      "lines": [
+        {"speaker": "narrator", "tts": "तभी सुबह की पहली किरण स्टेशन की सलाखों से अंदर आई, और इंस्पेक्टर का फोन ज़ोर से बज उठा।", "caption": "Subah ki pehli kiran aayi, aur Inspector ka phone zor se baj utha.", "sfx": "ding", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "एक गुमनाम नंबर से एक वीडियो क्लिप आई थी—वही ग्रे हुडी वाला आदमी, और वही होटल का सीक्रेट ऑडियो चिप।", "caption": "Ek anonymous number se clip aayi—grey hoodie waala aadmi, aur wahi secret audio chip.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "वीडियो के आखिर में बस एक ही लाइन लिखी थी: असली अपराधी आज शाम पहाड़ों की तरफ जा रहा है।", "caption": "Clip ke aakhir mein likha tha: \"Asli apraadhi aaj shaam pahaadon ki taraf ja raha hai.\"", "pause_after": 0.6},
+        {"speaker": "vikram", "tts": "जीप तैयार करो! यह लड़का कोई आम डिलीवरी बॉय नहीं है... हमें आज ही उस गांव तक पहुंचना होगा।", "caption": "Inspector: \"Jeep taiyaar karo! Humein aaj hi us gaon tak pahunchna hoga.\"", "sfx": "boom", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s17",
+      "chapter": 5,
+      "image": "assets/scenes/s17.png",
+      "camera": "pan_left",
+      "bgm": "warm",
+      "hud": {"badge": "EVENING 05:45 PM", "sub": "THE CALM BEFORE", "color": "gold"},
+      "lines": [
+        {"speaker": "narrator", "tts": "उधर पहाड़ों के बीच, एक खूबसूरत खुले आंगन में शाम की रोशनी जगमगा रही थी। हरियाली से घिरी एक गोल लकड़ी की मेज़ सजी थी।", "caption": "Udhar pahaadon ke beech, hariyali se ghire ek khule patio mein shaam ki roshni thi.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "मीरा अपनी दोस्त रिया और चचेरी बहन अनन्या के साथ बैठकर गर्म तंदूरी सीक और चाय का आनंद ले रही थी।", "caption": "Meera, Riya aur Ananya gol mez par baithkar garma-garam skewers aur chai enjoy kar rahi thi.", "pause_after": 0.5},
+        {"speaker": "riya", "tts": "यार मीरा, तुझे मान गए! इतना बड़ा तूफान आने वाला है और तू यहां शांत बैठकर खाना खा रही है?", "caption": "Riya: \"Yaar Meera, itna bada toofan aane waala hai aur tu yahan shaant baithi hai?\"", "pause_after": 0.5},
+        {"speaker": "meera", "tts": "जब तूफान के सामने कोई ऐसा खड़ा हो जिसे डर ही न लगे... तो घबराने की क्या ज़रूरत?", "caption": "Meera: \"Jab saamne koi aisa khada ho jise dar hi na lage... toh ghabraane ki kya zaroorat?\"", "pause_after": 0.7}
+      ]
+    },
+    {
+      "id": "s18",
+      "chapter": 5,
+      "image": "assets/scenes/s18.png",
+      "camera": "zoom_in",
+      "bgm": "warm",
+      "hud": {"badge": "SAFE HAVEN", "sub": "UNEXPECTED TRUST", "color": "gold"},
+      "lines": [
+        {"speaker": "narrator", "tts": "कबीर काली जैकेट और सफेद टी-शर्ट में चुपचाप मेज़ के पास खड़ा होकर प्लेटें सजा रहा था।", "caption": "Kabir kaali jacket aur safed T-shirt mein shaanti se mez ke paas khada tha.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "तीनों लड़कियां हंसते हुए उसे छेड़ने लगीं। गोद में बैठा स्नोई भी अपनी पूंछ हिलाकर मानो उसी का शुक्रिया अदा कर रहा था।", "caption": "Teeno ladkiyan hans rahi thi, aur Snowy bhi apni poonch hilaakar khush ho raha tha.", "pause_after": 0.5},
+        {"speaker": "riya", "tts": "सुनो हीरो, अगर कल सच में वो नकली वीडियो डिलीट हो गया, तो मेरी तरफ से पूरी ज़िंदगी चाय फ्री!", "caption": "Riya: \"Suno hero, agar kal woh nakli video delete hua, toh meri taraf se zindagi bhar chai free!\"", "pause_after": 0.5},
+        {"speaker": "kabir", "tts": "बस अदरक वाली बनाना। और हां... अगर किसी का फोन अभी अचानक बजे, तो घबराना मत।", "caption": "Kabir: \"Bas adrak waali banana. Aur haan... agar abhi kisi ka phone baje, toh ghabraana mat.\"", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s19",
+      "chapter": 5,
+      "image": "assets/scenes/s19.png",
+      "camera": "zoom_in_fast",
+      "bgm": "tension",
+      "hud": {"badge": "BREAKING NEWS", "sub": "ALL PHONES SYNCED", "color": "red"},
+      "lines": [
+        {"speaker": "narrator", "tts": "कबीर का यह कहना ही था कि सूरज पहाड़ों के पीछे छिप गया और आसमान गहरा नीला हो गया।", "caption": "Itna kehte hi sooraj doob gaya aur aasmaan gehra neela ho gaya.", "pause_after": 0.4},
+        {"speaker": "narrator", "tts": "ठीक उसी पल, मेज़ पर रखे तीनों फोन एक साथ वाइब्रेट होने लगे—ब्रेकिंग न्यूज़!", "caption": "Theek usi pal, mez par rakhe teeno phone ek saath vibrate hue—BREAKING NEWS!", "sfx": "glitch", "pause_after": 0.6},
+        {"speaker": "riya", "tts": "मीरा... यह देख! चैरिटी ट्रस्ट का डायरेक्टर अभी लाइव अरेस्ट हुआ है... वही असली गद्दार निकला!", "caption": "Riya: \"Meera yeh dekh! Charity Trust ka director live arrest hua hai... wahi asli gaddaar nikla!\"", "sfx": "boom", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "लेकिन रिया के हाथ अब भी कांप रहे थे, क्योंकि उसी खबर के नीचे पुलिस ने एक और तस्वीर जारी की थी—एक धुंधले से लड़के की, जिसकी आंखें नीली चमक रही थीं!", "caption": "Par neeche police ne ek aur tasveer jaari ki thi—ek ladke ki, jiski aankhein neeli chamak rahi thi!", "sfx": "riser", "pause_after": 0.8}
+      ]
+    },
+    {
+      "id": "s20",
+      "chapter": 6,
+      "image": "assets/scenes/s20.png",
+      "camera": "zoom_in",
+      "bgm": "cliffhanger",
+      "hud": {"badge": "LEVEL 1 UNLOCKED", "sub": "HOST #01 DETECTED", "color": "gold"},
+      "lines": [
+        {"speaker": "narrator", "tts": "कबीर धीरे से उस मेज़ से उठा और पहाड़ी की ऊंची चट्टान पर जाकर खड़ा हो गया। नीचे दूर शहर की बत्तियां झिलमिला रही थीं।", "caption": "Kabir dheere se utha aur pahaadi ki chattan par jaakar khada ho gaya.", "pause_after": 0.5},
+        {"speaker": "narrator", "tts": "अंधेरे जंगल के रास्ते पर, तीन काली पुलिस जीपों की तेज़ हेडलाइट्स तेज़ी से ऊपर की तरफ आ रही थीं।", "caption": "Andhere raaste par, teen kaali police jeeps ki headlights upar ki taraf aa rahi thi.", "sfx": "heartbeat", "pause_after": 0.6},
+        {"speaker": "narrator", "tts": "तभी उसके सामने हवा में वही नीली स्क्रीन फटकर सुनहरे-नीले रंग में बदल गई!", "caption": "Tabhi hawa mein woh neeli screen phatkar sunhare-neele rang mein badal gayi!", "sfx": "boom", "pause_after": 0.6},
+        {"speaker": "system", "tts": "मिशन पूरा हुआ। रैंक अपग्रेड: लेवल एक। चेतावनी: आपसे एक किलोमीटर दूर एक और सिस्टम यूज़र पहचाना गया है।", "caption": "[SYSTEM] Mission Complete. RANK UP: LEVEL 1. WARNING: Another SYSTEM USER detected 1 km away.", "sfx": "ding", "pause_after": 0.9},
+        {"speaker": "narrator", "tts": "आखिर वह दूसरा सिस्टम यूज़र कौन है? क्या वह इंस्पेक्टर विक्रम है, या मीरा? पार्ट दो देखने के लिए कमेंट में लिखिए—लेवल वन—और चैनल को सब्सक्राइब करना मत भूलिए!", "caption": "Aakhir woh doosra System User kaun hai? PART 2 ke liye comment mein likho 'LEVEL 1' aur subscribe karo!", "sfx": "boom", "pause_after": 1.2}
+      ]
+    }
+  ]
+}

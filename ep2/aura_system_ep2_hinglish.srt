@@ -1,0 +1,320 @@
+1
+00:00:02,950 --> 00:00:12,998
+Kya aapne kabhi socha tha ki jo Inspector Kabir ko dhoondh raha tha... uske paas pehle se 6 mahine ki badhat thi?
+
+2
+00:00:13,698 --> 00:00:25,111
+Pichhle episode mein Kabir ka Level 0 System gold Level 1 bana tha—par ek darawani warning ke saath.
+
+3
+00:00:25,611 --> 00:00:31,895
+[SYSTEM] Doori kam ho rahi hai. Doosra System User: 800m... 400m... 100m.
+
+4
+00:00:32,495 --> 00:00:38,917
+Kabir: "1 km se seedha darwaaze par? Jo bhi aa raha hai, woh mujhe pehle se jaanta hai."
+
+5
+00:00:40,517 --> 00:00:49,455
+Andheri pahaadi sadak par teen kaali police SUVs aakar ruki. Saari jagah laal-neeli batti chamak uthi.
+
+6
+00:00:50,055 --> 00:00:59,357
+Meera ghabrakar peeche hat gayi. Snowy uski god mein kaanp raha tha.
+
+7
+00:00:59,857 --> 00:01:05,275
+Meera: "Kabir... kya yeh log humein giraftaar karne aaye hain? Kisi ne location leak kar di!"
+
+8
+00:01:05,875 --> 00:01:12,915
+Tabhi sabse aage waali jeep ka darwaaza khula, aur baarish mein ek bhaari kadam bahar aaya.
+
+9
+00:01:14,415 --> 00:01:20,325
+Woh koi gunda nahi tha... woh Inspector Vikram Rathore the.
+
+10
+00:01:20,825 --> 00:01:31,875
+Par unke saath koi sipaahi nahi utra. Tabhi Kabir ka Level 1 radar laal chamak utha!
+
+11
+00:01:32,475 --> 00:01:39,293
+[SYSTEM] WARNING! Saamne waale vyakti ke paas active SYSTEM hai. Aura Color: CRIMSON RED.
+
+12
+00:01:39,993 --> 00:01:44,643
+Kabir: "Inspector ki bandook nahi... unki kalaai par kuch chamak raha hai."
+
+13
+00:01:46,243 --> 00:01:52,025
+Inspector Vikram ne bina kuch kahe apna baayaan haath upar uthaya.
+
+14
+00:01:52,525 --> 00:02:03,234
+Unki kalaai par bhi ek tooti ghadi thi—par neeli nahi, aag jaisi LAAL chamak rahi thi!
+
+15
+00:02:03,934 --> 00:02:14,535
+Inspector: "Shaant ho jaao Kabir. Tum bhi raat 12:00 baje ke baad jaage ho na?"
+
+16
+00:02:15,335 --> 00:02:23,506
+Baarish ke beech sannaata toot gaya. Kabir is shahar mein akela nahi tha.
+
+17
+00:02:27,806 --> 00:02:35,912
+Kuch hi der baad lakdi ke baraamde mein laalten ki roshni mein teeno aamne-saamne baithe the.
+
+18
+00:02:36,412 --> 00:02:45,692
+Inspector ne mez par ek purani laal file rakhi. Unki aankhon mein 6 mahine ki thakaan thi.
+
+19
+00:02:46,192 --> 00:02:55,194
+Inspector: "6 mahine pehle 12:00 baje mujhe bhi LAAL screen mili thi. Main hoon HOST #01."
+
+20
+00:02:55,894 --> 00:03:00,907
+Meera: "Host number ek? Matlab tum dono ke alawa koi aur bhi hai?"
+
+21
+00:03:02,407 --> 00:03:12,007
+Vikram ki laal ghadi chamki—hawa mein 10 second pehle ki yaad jaisi parchhaai ubhar aayi.
+
+22
+00:03:12,607 --> 00:03:25,727
+Inspector: "Mera skill hai MEMORY ECHO—pichhle 10 second ki asli jhalak phir se dikhana."
+
+23
+00:03:26,327 --> 00:03:35,969
+Kabir: "Aapka system ateet dikhata hai, aur mera chhupa sach... par humein kyun chuna gaya?"
+
+24
+00:03:36,569 --> 00:03:45,187
+Inspector: "Kyunki ek teesra aadmi bhi hai—sabse khatarnaak: HOST #00."
+
+25
+00:03:46,787 --> 00:03:55,555
+Vikram ne teen tasveerein nikali: pul haadsa, bank alarm, aur Hotel Oberoi CCTV glitch.
+
+26
+00:03:56,055 --> 00:04:06,939
+Inspector: "Har baar 12:00:01 AM par koi poore shahar ke cameras band kar deta tha."
+
+27
+00:04:07,439 --> 00:04:15,375
+Kabir ki nazar ek baingni signal par ruk gayi—wahi signal jo aaj raat drone mein mila tha!
+
+28
+00:04:15,975 --> 00:04:24,359
+Kabir: "Toh Meera ke 50 crore trust par hamla bhi usi HOST #00 ne karwaya hai!"
+
+29
+00:04:25,959 --> 00:04:33,532
+Achanak Meera ka chehra safed pad gaya—use kuch bada yaad aa gaya.
+
+30
+00:04:34,032 --> 00:04:41,499
+Meera: "Ruko! Woh chaar icons... maine bilkul wahi nishaan kahin aur dekhe the!"
+
+31
+00:04:42,099 --> 00:04:53,107
+Meera: "Mere pita ki purani diary mein wahi circle bana tha—aur woh aaj bhi underground vault mein band hai!"
+
+32
+00:04:53,807 --> 00:05:01,642
+Inspector: "Toh aaj raat 2:00 AM se pehle humein us vault ke andar pahunchna hoga!"
+
+33
+00:05:05,842 --> 00:05:14,546
+Tez baarish mein kaali jeep pahaadon se neeche chamakte shahar ki taraf daud padi.
+
+34
+00:05:15,046 --> 00:05:24,582
+Windshield par do rang chamak rahe the—Kabir ka NEELA aur Vikram ka LAAL.
+
+35
+00:05:25,082 --> 00:05:32,101
+Kabir: "Inspector, agar aaj hum pakde gaye toh aapka career khatam ho jaayega."
+
+36
+00:05:32,601 --> 00:05:42,469
+Inspector: "Agar hum chup rahe, toh kal shahar ka aakhiri bharosa bhi khatam ho jaayega."
+
+37
+00:05:44,069 --> 00:05:52,133
+01:40 AM par woh Oberoi Tower ke underground vault ke bahar pahunche.
+
+38
+00:05:52,633 --> 00:06:02,190
+Lamba corridor patli laal laser beams se bhara tha—ek galti aur poora tower lock!
+
+39
+00:06:02,790 --> 00:06:10,162
+[SYSTEM] Silent Observation active. Safe angle mil gaya—3 seconds window!
+
+40
+00:06:10,762 --> 00:06:19,381
+Kabir ne ek-ek kadam ginwaya, aur teeno seedha main vault door tak pahunch gaye.
+
+41
+00:06:20,881 --> 00:06:30,801
+Vault ka steel door naye 6-digit password se lock tha.
+
+42
+00:06:31,301 --> 00:06:33,500
+Inspector: "Hato. Ab meri baari hai."
+
+43
+00:06:33,900 --> 00:06:45,399
+Vikram ki laal ghadi ne hawa mein chamakne waale purane finger-echo dikha diye!
+
+44
+00:06:45,999 --> 00:06:53,295
+Beep... beep... click! Ek bhaari awaaz ke saath vault ka darwaaza khul gaya.
+
+45
+00:06:54,795 --> 00:07:05,419
+Andar sirf ek kaala box tha—pita ki brass diary aur ek chhota USB drive.
+
+46
+00:07:05,919 --> 00:07:13,620
+Jaise hi Meera ne aakhiri panna palta, uske haath kaanp gaye.
+
+47
+00:07:14,220 --> 00:07:21,644
+Meera: "Yeh naam toh mere apne chacha Rajesh Oberoi ka hai! Wahi asli mastermind hain!"
+
+48
+00:07:22,344 --> 00:07:29,619
+Theek usi pal poore basement mein laal siren goonj utha—darwaaze band hone lage!
+
+49
+00:07:33,819 --> 00:07:41,840
+Neeche se guards aa rahe the aur saari lifts band ho chuki thi.
+
+50
+00:07:42,340 --> 00:07:50,857
+Inspector: "Seedhiyon se chhat par bhaago—wahan se signal bahar ja sakta hai!"
+
+51
+00:07:51,357 --> 00:08:00,061
+Teeno daudte hue 40th floor ki bheegi rooftop par pahunche—bijli kadak rahi thi.
+
+52
+00:08:00,661 --> 00:08:07,082
+Aur saamne baarish ki dhundh mein koi pehle se unka intezaar kar raha tha.
+
+53
+00:08:08,682 --> 00:08:14,506
+Kaala suit, sunahra chashma aur thandi muskaan—Rajesh Oberoi.
+
+54
+00:08:15,006 --> 00:08:23,220
+Uske haath par kaala-baingni hologram tair raha tha—SHADOW SYSTEM!
+
+55
+00:08:23,820 --> 00:08:36,041
+Rajesh: "Main hoon HOST #00. Tumhare systems khilone hain—mera Shadow System poora shehar rok sakta hai!"
+
+56
+00:08:36,741 --> 00:08:44,890
+Meera: "Chacha, pita ne aap par bharosa kiya tha—aapne mujhe hi phansaaya?"
+
+57
+00:08:46,490 --> 00:08:55,728
+Rajesh ke ishara karte hi aasmaan mein darjanon drones chamak uthe—screens hack ho gayi!
+
+58
+00:08:56,328 --> 00:09:05,520
+Rajesh: "60 seconds mein nakli video 1 crore logon ko live jaayega. Rok kar dikhao!"
+
+59
+00:09:06,120 --> 00:09:13,791
+[SYSTEM] Alert: Akela System shield nahi tod sakta. Sync recommended with HOST #01!
+
+60
+00:09:14,491 --> 00:09:20,272
+Kabir: "Inspector! Haath dijiye—ateet aur sach ko aaj ek saath milna hoga!"
+
+61
+00:09:21,772 --> 00:09:33,463
+Kabir ki neeli aur Vikram ki laal ghadi takraayi—ek bhayanak DUAL PULSE phoot pada!
+
+62
+00:09:34,063 --> 00:09:46,948
+Memory Echo ne asli proof khincha, aur Silent Observation ne drone shield tod di!
+
+63
+00:09:47,548 --> 00:09:51,729
+Sheeshe ki tarah baingni shield hawa mein toot kar bikhar gayi!
+
+64
+00:09:52,429 --> 00:09:55,669
+Rajesh: "Naamumkin! Yeh data override kaise hua?!"
+
+65
+00:09:59,769 --> 00:10:10,863
+Sirf 3 second bache the—nakli video ruka aur asli saboot poore shehar mein live chala gaya!
+
+66
+00:10:11,463 --> 00:10:20,380
+Neeche sadak par police sirens goonj uthe. Rajesh ghutnon ke bal gir pada.
+
+67
+00:10:20,980 --> 00:10:26,496
+Inspector: "Tumhara khel khatam Rajesh. Yeh shehar ab andhere mein nahi chalega."
+
+68
+00:10:27,196 --> 00:10:33,894
+Hathkadi ki awaaz ke saath 6 mahine ki saazish khatam hui.
+
+69
+00:10:35,494 --> 00:10:40,956
+Subah ki sunahri dhoop ne poori chhat ko roshan kar diya.
+
+70
+00:10:41,456 --> 00:10:50,501
+Meera ne pehli baar bina dar ke gehri saans li. Aankhon mein aansu aur chehre par muskaan thi.
+
+71
+00:10:51,001 --> 00:10:57,806
+Meera: "Kabir... agar tum na hote toh aaj mere paas kuch nahi bachta. Shukriya."
+
+72
+00:10:58,406 --> 00:11:06,022
+Snowy ne khushi se poonch hilaayi—maano keh raha ho, chalo adrak chai peete hain!
+
+73
+00:11:07,622 --> 00:11:15,516
+Har news channel par ek hi headline thi: 50 crore trust safe, Rajesh Oberoi arrested!
+
+74
+00:11:16,016 --> 00:11:23,162
+Inspector Vikram ne Kabir ki taraf ek special unit card badhaya.
+
+75
+00:11:23,662 --> 00:11:34,161
+Inspector: "Ab tum delivery boy nahi rahe, partner. Agli 12:00 AM alert par phone uthana."
+
+76
+00:11:34,761 --> 00:11:37,982
+Kabir: "Zaroor sir... bas is baar chai aapke bill se."
+
+77
+00:11:42,182 --> 00:11:48,902
+Us raat 12:00 AM Kabir wapas apne kamre mein baitha tha—shaant aur thaka hua.
+
+78
+00:11:49,402 --> 00:12:00,218
+Tabhi neeli aur laal screen ek saath chamki—aur ek chhupi sunahri file khul gayi!
+
+79
+00:12:00,818 --> 00:12:08,980
+[SYSTEM] RANK UP: LEVEL 2. CREATOR: MEERA'S FATHER. STATUS: STILL ALIVE!
+
+80
+00:12:09,880 --> 00:12:24,600
+Toh Meera ke pita zinda hain?! SEASON 2 ke liye comment mein likho 'LEVEL 2' aur subscribe karo!
+
